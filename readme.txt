@@ -1,10 +1,9 @@
 === Responsive Testing: simulate different devices ===
 Contributors: giuse
-Donate link: buymeacoffee.com/josem
 Donate link:
 Tags: responsive check, responsive testing, device simulation, responsive design, size animation
 Requires at least: 4.6
-Tested up to: 7.2
+Tested up to: 5.9
 Stable tag: 0.0.1
 Requires PHP: 5.6
 License: GPLv2 or later
